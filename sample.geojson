@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "jupod sample path" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [10.123456789012, 50.987654321098],
+          [10.123456891234, 50.987654409876],
+          [10.125000000001, 50.988999999999]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": { "type": "Point", "coordinates": [10.1299999999, 50.9911111111, 212.5] }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"name":"jupod sample path"},"geometry":{"type":"LineString","coordinates":[[10.12346,50.98765],[10.125,50.989]]}},{"type":"Feature","properties":{},"geometry":{"type":"Point","coordinates":[10.13,50.99111,212.5]}}]}
+4 positions, 1 duplicates removed, 0 paths left intact; 532 -> 291 bytes
